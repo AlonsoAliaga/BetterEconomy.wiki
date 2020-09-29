@@ -2,7 +2,7 @@
 There is only one command: **/bettereconomy**\
 \
 **Aliases available are:**\
-/beconomy\
+/beconomy
 
 ## Sub commands
 ### /bettereconomy main
